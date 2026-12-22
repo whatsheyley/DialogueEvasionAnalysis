@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!manifest.json
+!scores.json
+!run_experiment.py
+!efficiency.py
+!compare_models.py
+!diagnostics.py
+!check_results.py
+!fetch_assets.py
